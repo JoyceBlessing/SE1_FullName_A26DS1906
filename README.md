@@ -24,3 +24,17 @@ This is an Android application developed using Android Studio. It allows users t
 
 5. ## Project Status
 The Currency Converter application project has been uploaded to GitHub.
+
+## Application Screenshots
+
+### Successful Conversion (USD to EUR)
+![USD to EUR](Screenshots/successful_conversion_eur.png)
+
+### Successful Conversion (USD to GBP)
+![USD to GBP](Screenshots/successful_conversion_gbp.png)
+
+### Empty Input
+![Empty Input](Screenshots/empty_input.png)
+
+### Error Handling
+![Error Handling](Screenshots/error_handling.png)
