@@ -21,3 +21,6 @@ This is an Android application developed using Android Studio. It allows users t
 2. Open the project in Android Studio.
 3. Allow Gradle to sync.
 4. Run the application on an emulator or Android device.
+
+5. ## Project Status
+The Currency Converter application project has been uploaded to GitHub.
